@@ -39,18 +39,23 @@ model.pth          Segmentation checkpoint (328 MB) — NOT in git, see "Model c
 therefore **not** stored in git. It is published as a GitHub Release asset. Download it and
 place it in the repository root next to `main.py`:
 
-- **Download:** https://github.com/UraModi/DA-OCT-MICCAI/releases/download/v1.0/model.pth
-- **Size:** 328,220,949 bytes
-- **SHA-256:** `811e16fbbbf8c5821d8be1981185ef08e106e8b12b91178b84d3552253de3669`
+GitHub's release uploader does not accept a bare `.pth`, so the checkpoint is published as a
+**ZIP** (`model.pth.zip`). Download it, unzip, and place `model.pth` in the repository root.
+
+- **Download (zip):** https://github.com/UraModi/DA-OCT-MICCAI/releases/download/v1.0/model.pth.zip
+- **Unzipped file:** `model.pth`, 328,220,949 bytes
+- **SHA-256 (of `model.pth`):** `811e16fbbbf8c5821d8be1981185ef08e106e8b12b91178b84d3552253de3669`
 
 ```bash
 # from the repository root
-curl -L -o model.pth \
-  https://github.com/UraModi/DA-OCT-MICCAI/releases/download/v1.0/model.pth
-sha256sum model.pth   # must match the SHA-256 above
+curl -L -o model.pth.zip \
+  https://github.com/UraModi/DA-OCT-MICCAI/releases/download/v1.0/model.pth.zip
+unzip model.pth.zip        # -> model.pth
+sha256sum model.pth        # must match the SHA-256 above
 ```
 
-> The download link becomes live once the `v1.0` release is published (see `RELEASE_UPLOAD.md`).
+> The download link becomes live once the `v1.0` release has `model.pth.zip` attached
+> (see `RELEASE_UPLOAD.md`).
 
 ## Requirements
 

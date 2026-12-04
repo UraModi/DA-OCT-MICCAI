@@ -35,11 +35,22 @@ model.pth          Segmentation checkpoint (328 MB) — NOT in git, see "Model c
 
 ## Model checkpoint
 
-`model.pth` (~328 MB, the segmentation weights) exceeds GitHub's 100 MB per-file limit and is
-therefore **not** stored in this repository. Download it from the release/archive linked here
-and place it in the repository root next to `main.py`:
+`model.pth` (328 MB, the segmentation weights) exceeds GitHub's 100 MB per-file limit and is
+therefore **not** stored in git. It is published as a GitHub Release asset. Download it and
+place it in the repository root next to `main.py`:
 
-> **Checkpoint download:** _(add the GitHub Release asset or Zenodo DOI link here)_
+- **Download:** https://github.com/UraModi/DA-OCT-MICCAI/releases/download/v1.0/model.pth
+- **Size:** 328,220,949 bytes
+- **SHA-256:** `811e16fbbbf8c5821d8be1981185ef08e106e8b12b91178b84d3552253de3669`
+
+```bash
+# from the repository root
+curl -L -o model.pth \
+  https://github.com/UraModi/DA-OCT-MICCAI/releases/download/v1.0/model.pth
+sha256sum model.pth   # must match the SHA-256 above
+```
+
+> The download link becomes live once the `v1.0` release is published (see `RELEASE_UPLOAD.md`).
 
 ## Requirements
 

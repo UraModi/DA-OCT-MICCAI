@@ -1,0 +1,12 @@
+# Large checkpoint (328 MB) exceeds GitHub's 100 MB file limit — hosted separately (see README).
+model.pth
+*.pth
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

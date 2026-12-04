@@ -1,0 +1,5 @@
+# Runtime dependencies for inference (main.py / entrypoint.sh).
+# timm and segmentation_models_pytorch are VENDORED in ./libs — no need to pip-install them.
+torch>=2.0
+numpy>=1.24
+opencv-python-headless>=4.8
